@@ -1,0 +1,9 @@
+#include <stdio.h> //input and output 
+int main () {
+int num1 =19; // declare  and initialize the first number
+int num2 =49;// declare and  initialize the second number
+int sum;
+    sum = num1+num2; // add the two number
+    printf("%d",sum);// print the answer
+
+}
