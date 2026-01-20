@@ -1,0 +1,40 @@
+#include <stdio.h>
+
+int main() {
+
+
+int apple_qty, mango_qty, banana_qty;
+
+    int apple_price = 10;   // price per kg
+    int mango_price = 60;    // price per kg
+    int banana_price = 40;   // price per kg
+
+    int total;
+
+    printf("===== Super Market Bill System =====");
+
+    printf("Enter quantity of Apple (kg): ");
+    scanf("%d", &apple_qty);
+
+    printf("Enter quantit of Mango (kg): ");
+    scanf("%d", &mango_qty);
+
+    printf("Enter quantity of Banana (kg): ");
+    scanf("%d", &banana_qty);
+
+    total = (apple_qty * apple_price) +
+            (mango_qty * mango_price) +
+            (banana_qty * banana_price);
+
+    printf("\n------ BILL ------\n");
+    printf("Apple   : %d kg x %d = %d\n", apple_qty, apple_price, apple_qty * apple_price);
+    printf("Mango   : %d kg x %d = %d\n", mango_qty, mango_price, mango_qty * mango_price);
+    printf("Banana  : %d kg x %d = %d\n", banana_qty, banana_price, banana_qty * banana_price);
+
+    printf("\nTotal Amount = %d\n", total);
+    printf("------------------\n");
+
+    return 0;
+}
+
+
